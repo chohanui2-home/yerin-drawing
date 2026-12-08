@@ -31,3 +31,32 @@ radial-gradient(circle at 92% 8%, rgba(228,214,255,.55), transparent 40%),
 linear-gradient(180deg,#FFF9F5 0%, #FDF1F7 48%, #F6F1FF 100%);
 color:var(--ink);
 font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Segoe UI",Roboto,"Malgun Gothic","맑은 고딕",sans-serif;
+-webkit-text-size-adjust:100%;
+-webkit-user-select:none;user-select:none;
+overflow:hidden;
+}
+.app{
+height:100vh;height:100dvh;
+display:grid;
+gap:6px;
+padding:calc(6px + env(safe-area-inset-top)) calc(9px + env(safe-area-inset-right)) calc(6px + env(safe-area-inset-bottom)) calc(9px + env(safe-area-inset-left));
+grid-template-areas:"head" "tools" "board" "toolline" "nav" "tabs";
+grid-template-rows:auto auto minmax(0,1fr) auto auto auto;
+}
+header.topbar{grid-area:head;display:flex;align-items:center;justify-content:center;gap:6px}
+header.topbar h1{
+margin:0;font-size:clamp(18px,5.2vw,25px);font-weight:900;letter-spacing:-0.6px;
+color:var(--rose-deep);white-space:nowrap;text-align:center;
+text-shadow:0 1px 0 #fff, 0 3px 8px rgba(214,92,140,.16);
+}
+header.topbar .orn{font-size:clamp(12px,3.2vw,16px);color:var(--gold);line-height:1;filter:drop-shadow(0 1px 0 #fff)}
+header.topbar .orn.b{color:var(--lav)}
+.toptools{grid-area:tools;display:flex;align-items:center;justify-content:space-between;gap:6px}
+.grades{display:flex;gap:4px;flex-wrap:nowrap}
+.grade{
+height:29px;padding:0 9px;border-radius:999px;cursor:pointer;
+border:1.5px solid #F3CFE0;background:rgba(255,255,255,.9);
+color:#B4788F;font-size:12px;font-weight:800;font-family:inherit;
+box-shadow:0 1px 0 #fff inset;
+}
+
