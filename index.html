@@ -902,7 +902,7 @@ stages: STAGES,
 splitEdge: splitEdge,
 allowed: allowed
 };
-boot();
+boot();CBgYAAAUFCgoLCww=|BQQCDw8QEBE=|BQQCBQUKCg8PEBAR|BQQLEQoLBgoCBg==|BQQCBgYFBQsLEQ==|BQQCBgYKChAQEQ==|BQQCAQEAAAUFCwsR|BQQCAQEAAAYGCwsR|BQQCAQEFBQoKCwsR|BQQCAQEFBQoKEBAR|BQQCAQEFBQYGCwsR", "3": "BQUCBgYKChAQFg==|BQUCAQEFBQoKEBAW|BQUCBgYKCg8PFBQVFRY=|BQUCAQEAAAUFCgoVFRY=|BQUCBQUKCg8PFg==|BQUCBQUKCg8PFBQVFRY=|BQUCAQEFBQsLEBAW|BQUCAQEGBgoKEBAW|BQUCBgYFBQoKEBAW|BQUCBgYFBQsLEBAW|BQUCBgYKCg8PEBAW|BQUCBgYKCg8PFRUW|BQUCBgYKCgsLEBAW", "4": "BwUDDg4VFRwcHR0eHh8=|BwUDDg4WFhcXGA==|BwUDCAgAAAcHDg4Y|BwUDAgIBAQcHDw8XFx8=|BwUDAgIICAcHDw8XFx8=|BwUDAgIICA4ODw8XFx8=|BwUDAgIICA4OFhYXFx8=|BwUDAgIICA4OFhYeHh8=|BwUDAgIBAQAACAgPDxcXHw==|BwUDAgIBAQAACAgQEBcXHw==|BwUDAgIBAQcHDg4WFhcXHw==|BwUDAgIBAQcHDg4WFh4eHw=="}};for (__k in RAW.p1) { DATA.p1[__k] = decodeP1(RAW.p1[__k]); }for (__k in RAW.p2) { DATA.p2[__k] = decodeP2(RAW.p2[__k]); }var solved = 0, lastBig = false;function sfxDing(){ tone(988, 0, 0.09, "sine", 0.05); tone(1319, 0.07, 0.12, "sine", 0.045); }celebrate = function(){ won = true; S.locked = true; S.sel = -1; solved++; var big = (solved % 5 === 0); lastBig = big; if (big) { sfxWin(); burst(); toast(PRAISE[(Math.random() * PRAISE.length) | 0], 900); } else { sfxDing(); } if (advanceTimer) clearTimeout(advanceTimer); advanceTimer = setTimeout(function(){ advanceTimer = null; S.locked = false; won = false; goNext(true); }, big ? 600 : 500); };window.__yerin.solvedCount = function(){ return solved
 })();
 </script>
 </body>
